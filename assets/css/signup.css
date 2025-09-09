@@ -1,0 +1,114 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px 20px 40px; 
+    background: linear-gradient(to right, #b2fefa, #0ed2f7);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.page-title {
+    margin-bottom: 40px;
+    font-size: clamp(20px, 2.5vw, 28px); /* Responsif */
+    color: #333;
+    text-align: center;
+}
+
+.signup-container {
+    background: white;
+    padding: 40px 40px; /* lebih proporsional */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-sizing: border-box;
+}
+
+.signup-container input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+    margin-top: 2px;
+}
+
+.signup-container button {
+    width: 100%;
+    padding: 12px;
+    background: #00cc44;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 5px; /* sedikit jarak dari input */
+    box-sizing: border-box;
+}
+
+.signup-container button:hover {
+    background: #009933;
+}
+
+.signup-container p {
+    font-size: 14px;
+    margin-bottom: 0; /* hilangkan margin bawaan supaya rapi */
+}
+
+.signup-container p a {
+    color: #00aaff;
+    text-decoration: none;
+}
+
+/* Bagian bawah: info + chat button */
+.bottom-section {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    max-width: 380px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.info-text {
+    font-size: 15px;
+    color: #333;
+    flex: unset;
+    min-width: auto;
+}
+
+.chat-btn {
+    background: #00aaff;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 50px;
+    font-size: 14px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+.chat-btn:hover {
+    background: #0088cc;
+}
+
+/* Responsif untuk HP */
+@media (max-width: 600px) {
+    .bottom-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .chat-btn {
+        width: 100%;
+    }
+}

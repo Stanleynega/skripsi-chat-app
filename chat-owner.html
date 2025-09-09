@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Admin</title>
+    <link rel="stylesheet" href="assets/css/chat-owner.css">
+    <script src="http://localhost:3000/socket.io/socket.io.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<body>
+
+    <header class="chat-header">
+        <div class="company-info">
+            <img id="companyLogo" src="assets/img/sample.jpg" alt="Logo" class="company-logo">
+            <span id="companyName" class="company-name"></span>
+        </div>
+        <div class="customer-count">(0) Customer</div>
+        <button class="settings-btn" id="settingsBtn">Setelan</button>
+    </header>
+
+    <div class="chat-container" id="chatContainer">
+        <!-- Chat messages akan muncul via JS -->
+    </div>
+
+    <div class="chat-input">
+        <input type="text" id="messageInput" placeholder="Ketik pesan...">
+        <button id="sendBtn">Kirim</button>
+    </div>
+
+    <!-- Popup Setelan -->
+    <div class="popup" id="popup">
+        <div class="popup-content">
+            <button id="editBtn">Edit</button>
+            <button id="logoutBtn">Log Out</button>
+        </div>
+    </div>
+
+    <div id="toast-container"></div>
+
+
+    <script src="assets/js/chat-owner.js"></script>
+</body>
+</html>

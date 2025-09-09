@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #b2fefa, #0ed2f7);
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 15px; /* aman */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.page-title {
+    margin: 0;
+    font-size: clamp(14px, 2.5vw, 18px); /* responsif otomatis */
+    white-space: nowrap; /* supaya teks tidak turun */
+    overflow: hidden;
+    text-overflow: ellipsis; /* kalau tetap sempit, kasih "..." */
+    max-width: 60%; /* biar tidak melebihi header */
+}
+
+.header .back-btn {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.company-list {
+    padding: 100px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.company-card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.company-card img {
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+.company-name {
+    font-weight: bold;
+    flex: 1;
+}
+
+.chat-link {
+    color: #00aaff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+@media (max-width: 400px) {
+    .page-title {
+        font-size: 14px;
+    }
+}
+

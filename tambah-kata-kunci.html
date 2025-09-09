@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Kata Kunci</title>
+    <link rel="stylesheet" href="assets/css/tambah-kata-kunci.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <div class="header">
+        <a href="edit-akun.html" class="back-btn">&lt; Kembali</a>
+        <h2 class="page-title">Tambah Kata Kunci Untuk Membantu Customer</h2>
+    </div>
+
+    <div class="container">
+
+        <button class="add-btn" id="add-btn">+</button>
+
+        <div class="input-form" id="input-form" style="display: none;">
+            <input type="text" id="keyword-input" placeholder="Ketik Kata Kunci">
+            <textarea id="info-input" placeholder="Ketik Informasi"></textarea>
+            <button class="save-btn" id="save-btn">Simpan</button>
+        </div>
+        <div id="keyword-list" class="keyword-list"></div>
+    </div>
+
+    <script src="assets/js/tambah-kata-kunci.js"></script>
+</body>
+</html>

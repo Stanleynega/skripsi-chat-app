@@ -1,0 +1,195 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #b2fefa, #0ed2f7);
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 10px 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    width: 100%;
+    box-sizing: border-box;
+    max-width: 100%; /* Biar gak lebih besar dari layar */
+    z-index: 1000;
+}
+
+.header .back-btn {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.header .title {
+    font-size: 18px;
+    font-weight: bold;
+    white-space: nowrap; /* Supaya gak turun ke bawah */
+}
+
+.container {
+    padding: 20px;
+    max-width: 500px;
+    margin: 80px auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profile-photo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-photo img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ccc;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.profile-photo input {
+    display: block;
+    margin: 10px auto;
+}
+
+.edit-section label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+.edit-section input,
+.edit-section textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.button-section {
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.button-section button {
+    padding: 12px;
+    background: #00aaff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.save-cancel {
+    display: flex;
+    justify-content: space-between;
+}
+
+.save-btn {
+    background: #00cc44;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.cancel-btn {
+    background: #ff4d4d;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* POPUP */
+/* Overlay */
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+    display: none; /* default sembunyi */
+}
+
+/* Popup box */
+.popup {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px; /* Bisa sesuaikan */
+    max-width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Judul */
+.popup h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Textarea */
+.popup textarea {
+    width: 100%;
+    height: 100px;
+    resize: none;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Tombol */
+.popup-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.popup-buttons button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#save-template {
+    background: #4CAF50;
+    color: white;
+}
+
+#close-popup {
+    background: #f44336;
+    color: white;
+}
+

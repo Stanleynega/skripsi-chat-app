@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setelan - Admin</title>
+    <link rel="stylesheet" href="assets/css/edit-akun.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <div class="header">
+    <a href="chat-owner.html" class="back-btn">&lt; Kembali</a>
+    <div class="title">Setelan</div>
+</div>
+
+
+    <main class="container">
+        <!-- Foto Profil -->
+        <div class="profile-photo">
+            <img src="assets/img/sample.jpg" alt="Foto Profil" id="profile-img">
+            <input type="file" id="upload-photo" accept="image/*">
+        </div>
+
+        <!-- Form Edit Profil -->
+        <div class="edit-section">
+            <label>Nama Perusahaan</label>
+            <input type="text" id="company-name">
+            <label>Password</label>
+            <input type="password" id="password">
+            <label>Email</label>
+            <input type="email" id="email">
+            <label>Alamat</label>
+            <textarea id="address"></textarea>
+        </div>
+
+        <!-- Tombol Tambahan -->
+        <div class="button-section">
+            <button id="add-keyword-btn">Tambah Kata Kunci</button>
+            <button id="add-template-btn">Tambah Template Balasan Otomatis</button>
+        </div>
+
+        <!-- Tombol Simpan & Batal -->
+        <div class="save-cancel">
+            <button class="save-btn">Simpan</button>
+            <button class="cancel-btn">Batal</button>
+        </div>
+    </main>
+
+    <!-- POPUP Template Balasan -->
+    <div class="popup-overlay" id="popup-overlay">
+        <div class="popup">
+            <h3>Template Balasan Otomatis</h3>
+            <textarea id="auto-reply-text" placeholder="Tulis pesan pembuka...">Halo kak, ada yang bisa dibantu?...</textarea>
+            <div class="popup-buttons">
+                <button id="save-template">Simpan</button>
+                <button id="close-popup">Batal</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/edit-akun.js"></script>
+</body>
+</html>
